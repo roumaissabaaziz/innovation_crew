@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a5c38;
+    padding: 15px 40px;
+}
+
+nav .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #90ee90;
+}
+
+/* HERO */
+.hero {
+    background-color: #1a5c38;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.btn {
+    background-color: white;
+    color: #1a5c38;
+    padding: 12px 35px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #90ee90;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.stat h2 {
+    font-size: 45px;
+    color: #1a5c38;
+    font-weight: bold;
+}
+
+.stat p {
+    font-size: 16px;
+    color: #555;
+    margin-top: 5px;
+}/* PAGE TITLE */
+.page-title {
+    background-color: #1a5c38;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-title h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background-color: #ffffff;
+}
+
+.about-box {
+    background-color: #f4f4f4;
+    border-left: 5px solid #1a5c38;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+.about-box h2 {
+    color: #1a5c38;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.about-box p {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* STRUCTURE */
+.structure {
+    background-color: #f9f9f9;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.structure h2 {
+    color: #1a5c38;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.structure-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.structure-card {
+    background-color: white;
+    border: 2px solid #1a5c38;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a5c38;
+    transition: 0.3s;
+}
+
+.structure-card:hover {
+    background-color: #1a5c38;
+    color: white;
+}/* ACTIVITIES */
+.activities-section {
+    padding: 60px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.section-title {
+    color: #1a5c38;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.activity-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 30px 20px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.activity-card:hover {
+    border-color: #1a5c38;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(26,92,56,0.15);
+}
+
+.activity-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.activity-card h3 {
+    color: #1a5c38;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.activity-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}/* INNOVA HERO */
+.innova-hero {
+    background: linear-gradient(135deg, #1a5c38, #2d8653);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.innova-badge {
+    background-color: rgba(255,255,255,0.2);
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.innova-hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.innova-hero p {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.innova-edition {
+    font-size: 16px !important;
+    opacity: 0.8;
+    margin-top: 10px !important;
+}
+
+/* INNOVA ABOUT */
+.innova-about {
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.innova-about h2 {
+    color: #1a5c38;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.innova-about p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* COMPETITIONS */
+.competitions {
+    background-color: #f9f9f9;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.comp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.comp-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.comp-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(26,92,56,0.15);
+}
+
+.comp-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.comp-card h3 {
+    color: #1a5c38;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.comp-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* INNOVA REGISTER */
+.innova-register {
+    background-color: #1a5c38;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.innova-register h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.innova-register p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.register-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background-color: white;
+    color: #1a5c38;
+}/* FORMS SECTION */
+.forms-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+}
+
+.form-card {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 40px 30px;
+    width: 420px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+    color: #1a5c38;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.form-desc {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #1a5c38;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #1a5c38;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #2d8653;
+}
+
+/* CONTACT */
+.contact-section {
+    background-color: #1a5c38;
+    color: white;
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact-item {
+    background-color: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 15px;
+}/* FOOTER */
+footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer span {
+    color: #2d8653;
+    font-weight: bold;
+}
